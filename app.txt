@@ -1,1 +1,2 @@
 Moj prvi GIT projekat
+Dodajem novu liniju
