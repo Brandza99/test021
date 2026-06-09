@@ -1,0 +1,12 @@
+services:
+
+  web:
+    image: nginx
+    ports:
+      - "8125:80"
+    environment:
+      - APP_NAME=YamlRepair
+      - ENV=practice
+
+  redis:
+    image: redis
