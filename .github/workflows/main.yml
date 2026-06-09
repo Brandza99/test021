@@ -1,12 +1,13 @@
-name: Broken Workflow
+name: Broken Workflows
 
-  on:
-    push:
+on:
+  push:
 
-  jobs:
-    build:
-      runs-on: ubuntu-latest
-      steps:
-        -name: Print message
-         run: echo "Hello Devops"
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Print message
+        run: echo "Hello Devops"
+
 
